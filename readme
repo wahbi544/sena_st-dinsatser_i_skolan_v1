@@ -1,0 +1,20 @@
+sena_stödinsatser_i_skolan_v1
+
+Beskrivning
+Programmet hjälper lärare att identifiera elever som kan behöva extra stöd.
+Systemet hämtar elevens data och använder Machine Learning (Linear Regression) för att uppskatta elevens resultat.
+Om den förväntade poängen är låg visas förslag på åtgärder.
+Tekniker
+
+- Python
+- CSV
+- scikit-learn
+- Matplotlib
+Starta programmet
+pip install -r requirements.txt
+python3 main.py
+
+
+
+Författare
+Wahbi Barwari Bala
